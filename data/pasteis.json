@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "nome": "Pastel de Queijo",
+    "preco": 10.0,
+    "categoria": "pasteis",
+    "descricao": "Clássico pastel recheado com queijo derretido."
+  },
+  {
+    "id": 2,
+    "nome": "Pastel de Carne",
+    "preco": 12.0,
+    "categoria": "pasteis",
+    "descricao": "Pastel tradicional recheado com carne moída temperada."
+  },
+  {
+    "id": 3,
+    "nome": "Pastel de Frango com Catupiry",
+    "preco": 13.5,
+    "categoria": "pasteis",
+    "descricao": "Frango desfiado com catupiry cremoso."
+  },
+  {
+    "id": 4,
+    "nome": "Pastel de Pizza",
+    "preco": 12.5,
+    "categoria": "pasteis",
+    "descricao": "Queijo, presunto e tomate no estilo pizza."
+  },
+  {
+    "id": 5,
+    "nome": "Pastel de Chocolate",
+    "preco": 11.0,
+    "categoria": "pasteis-doces",
+    "descricao": "Chocolate cremoso e bem recheado."
+  },
+  {
+    "id": 6,
+    "nome": "Pastel de Banana com Canela",
+    "preco": 10.5,
+    "categoria": "pasteis-doces",
+    "descricao": "Banana caramelizada com toque de canela."
+  },
+  {
+    "id": 7,
+    "nome": "Pastel de Doce de Leite",
+    "preco": 11.5,
+    "categoria": "pasteis-doces",
+    "descricao": "Doce de leite cremoso e delicioso."
+  },
+  {
+    "id": 8,
+    "nome": "Pastel de Morango com Chocolate",
+    "preco": 13.0,
+    "categoria": "pasteis-doces",
+    "descricao": "Morangos picados com chocolate."
+  },
+  {
+    "id": 9,
+    "nome": "Pastel de Camarão",
+    "preco": 18.0,
+    "categoria": "pasteis-exoticos",
+    "descricao": "Recheio de camarão bem temperado."
+  },
+  {
+    "id": 10,
+    "nome": "Pastel de Costela com Cheddar",
+    "preco": 17.5,
+    "categoria": "pasteis-exoticos",
+    "descricao": "Costela desfiada com cheddar cremoso."
+  },
+  {
+    "id": 11,
+    "nome": "Pastel de Calabresa com Abacaxi",
+    "preco": 15.0,
+    "categoria": "pasteis-exoticos",
+    "descricao": "Mistura agridoce e diferente."
+  },
+  {
+    "id": 12,
+    "nome": "Pastel de 4 Queijos",
+    "preco": 16.0,
+    "categoria": "pasteis-exoticos",
+    "descricao": "Combinação intensa de quatro queijos."
+  },
+  {
+    "id": 13,
+    "nome": "Fogasa Tradicional",
+    "preco": 14.0,
+    "categoria": "fogasas",
+    "descricao": "Versão tradicional da casa."
+  },
+  {
+    "id": 14,
+    "nome": "Fogasa de Frango",
+    "preco": 15.5,
+    "categoria": "fogasas",
+    "descricao": "Fogasa recheada com frango temperado."
+  },
+  {
+    "id": 15,
+    "nome": "Fogasa de Queijo",
+    "preco": 14.5,
+    "categoria": "fogasas",
+    "descricao": "Fogasa recheada com muito queijo."
+  },
+  {
+    "id": 16,
+    "nome": "Fogasa Especial",
+    "preco": 17.0,
+    "categoria": "fogasas",
+    "descricao": "Recheio especial com sabor marcante."
+  }
+]
